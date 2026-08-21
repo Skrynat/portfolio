@@ -9,6 +9,7 @@ This portfolio highlights hands-on work with Linux, Windows, virtualization, net
 ### Proxmox Homelab
 
 A self-hosted lab built around Proxmox VE with Debian virtual machines and LXC containers.
+Built and maintain a segmented self-hosted environment for remote access, surveillance, testing, and service hosting.
 
 Highlights:
 
@@ -30,6 +31,7 @@ Highlights:
 ### ThinkPad Linux Troubleshooting
 
 Linux workstation and troubleshooting project based on an Arch Linux ThinkPad X1 Carbon.
+Documented real troubleshooting investigations involving CPU power limits, Linux kernel modules, and watchdog behaviour.
 
 Highlights:
 
@@ -67,3 +69,4 @@ Highlights:
 ## Contact
 
 Email: work@skrynat.dev
+GitHub: https://github.com/Skrynat
