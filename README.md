@@ -69,4 +69,5 @@ Highlights:
 ## Contact
 
 Email: work@skrynat.dev
+
 GitHub: https://github.com/Skrynat
