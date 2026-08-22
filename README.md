@@ -1,6 +1,8 @@
 # Natanel Skribovski — IT Portfolio
 
-CompTIA A+ certified IT support professional based in Calgary, Alberta.
+CompTIA A+ certified IT support candidate based in Calgary, Alberta.
+
+I focus on hands-on troubleshooting, Linux and Windows administration, networking, virtualization, and technical documentation.
 
 This portfolio highlights hands-on work with Linux, Windows, virtualization, networking, remote administration, hardware troubleshooting, and technical documentation.
 
@@ -64,10 +66,16 @@ Highlights:
 
 ## Certification
 
-- CompTIA A+
+### CompTIA A+
+
+[![CompTIA A+](assets/comptia-a-ce-certification.1.png)](https://www.credly.com/badges/c386780a-9a09-4b82-b707-3192443485c5/public_url)
+
+- Issued: August 21, 2026
+- Expires: August 21, 2029
+- [Verify credential](https://www.credly.com/badges/c386780a-9a09-4b82-b707-3192443485c5/public_url)
 
 ## Contact
 
-Email: work@skrynat.dev
+- Email: work@skrynat.dev
+- GitHub: https://github.com/Skrynat
 
-GitHub: https://github.com/Skrynat
