@@ -4,8 +4,6 @@ CompTIA A+ certified IT support candidate based in Calgary, Alberta.
 
 I focus on hands-on troubleshooting, Linux and Windows administration, networking, virtualization, and technical documentation.
 
-This portfolio highlights hands-on work with Linux, Windows, virtualization, networking, remote administration, hardware troubleshooting, and technical documentation.
-
 ## Featured Projects
 
 ### Proxmox Homelab
