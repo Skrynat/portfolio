@@ -1,8 +1,8 @@
 # Natanel Skribovski — IT Portfolio
 
-CompTIA A+ certified IT support candidate based in Calgary, Alberta.
+IT professional based in Calgary, Alberta, focused on IT infrastructure, systems administration, technical support and automation.
 
-I focus on hands-on troubleshooting, Linux and Windows administration, networking, virtualization, and technical documentation.
+CompTIA A+ and Google IT Support certified, with hands-on experience in Linux, Windows, networking, virtualization and Power Platform automation.
 
 ## Featured Projects
 
@@ -16,7 +16,6 @@ Highlights:
 - Proxmox VE virtualization
 - Debian Linux administration
 - Virtual machines and LXC containers
-- Docker workloads
 - SSH key-based administration
 - Tailscale subnet routing
 - Storage and service administration
@@ -50,7 +49,6 @@ Highlights:
 - Windows 10/11
 - Linux: Arch Linux and Debian
 - Proxmox VE
-- Docker
 - Virtual machines and LXC containers
 - TCP/IP and networking fundamentals
 - SSH
@@ -62,7 +60,7 @@ Highlights:
 - Git and GitHub
 - Technical documentation
 
-## Certification
+## Certifications
 
 ### CompTIA A+
 
@@ -71,6 +69,11 @@ Highlights:
 - Issued: August 21, 2026
 - Expires: August 21, 2029
 - [Verify credential](https://www.credly.com/badges/c386780a-9a09-4b82-b707-3192443485c5/public_url)
+
+### Google IT Support Professional Certificate
+
+- Issued: November 2026
+- [Verify credential](https://www.credly.com/badges/580f4250-2b16-46c8-868f-f54f85caa67b/public_url)
 
 ## Contact
 
